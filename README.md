@@ -48,7 +48,7 @@ philosophy:    "AI 时代淘金的人多，我想当造工具的人。"
 | MiMo Vision MCP | 在 MCP 客户端分析图片 · Image analysis for MCP clients | [源码](https://github.com/yc5991/mimo-vision-mcp) |
 
 - **DSH 插件** [dsh-wechatbot](https://github.com/yc5991/dsh-wechatbot) · [dsh-peer-sync](https://github.com/yc5991/dsh-peer-sync) · [aether-alive](https://github.com/yc5991/aether-alive)
-- **Windows 工具** [cst-pilot](https://github.com/yc5991/cst-pilot) · [wpf-desktop-app-builder](https://github.com/yc5991/wpf-desktop-app-builder)
+- **Windows 工具** [wpf-desktop-app-builder](https://github.com/yc5991/wpf-desktop-app-builder)
 - **检索实验** [zzz-bot-skill](https://github.com/yc5991/zzz-bot-skill)
 
 ---
